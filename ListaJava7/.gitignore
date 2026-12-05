@@ -1,0 +1,16 @@
+# Compilados
+*.class
+out/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Logs
+*.log
+hs_err_pid*
+
+# Windows
+Thumbs.db
+Desktop.ini
